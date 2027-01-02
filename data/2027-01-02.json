@@ -1,0 +1,873 @@
+{
+ "date": "2027-01-02",
+ "posts": [
+  {
+   "id": "https://www.cyclingnews.com/pro-cycling/racing/mathieu-van-der-poel-adds-surprise-new-years-day-cyclo-cross-appearance-to-schedule/",
+   "date": "2027-01-02",
+   "slug": "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross",
+   "rubric": "news",
+   "rubric_name": "Новости велоспорта",
+   "emoji": "📰",
+   "color": "#ff5a36",
+   "topic": "Mathieu van der Poel adds surprise New Year's Day cyclo-cross appearance to schedule",
+   "title": "Van der Poel вернулся: Новый год в cyclo-cross",
+   "hook": "Вернулся король cyclo-cross! Mathieu van der Poel появится на старте в Новый год.",
+   "slides": [
+    {
+     "h": "Кто вернулся?",
+     "t": "Mathieu van der Poel (Alpecin-Premier Tech) добавил неожиданную гонку на Новый год. После ограниченного графика он выступит в Baal 1 января. Это будет его первая гонца с 21 января 2024 года."
+    },
+    {
+     "h": "Кто будет соперником?",
+     "t": "На старте в Baal будут Wout van Aert и Thibau Nys. Это может стать одним из самых больших шоу фуршета праздников. Van der Poel ранее выиграл здесь в прошлом году."
+    },
+    {
+     "h": "Какова будет цель?",
+     "t": "Van der Poel планирует закончить сезон Чемпионатом мира в Остенде 31 января, где он может выиграть девятый мировой титул. Пока он не beaten на cyclo-cross bike с января 2024 года."
+    },
+    {
+     "h": "Что делать фанатам?",
+     "t": "Следуй за World Cup в Zonhoven 3 января. Van der Poel вернется на байк и продолжит свою гонку за общий титул."
+    }
+   ],
+   "narration": "Mathieu van der Poel добавил сюрприз в свой график. 1 января он выступит в Baal. Это будет его первая гонца с января 2024 года. Он выиграл там в прошлом году. Встречаются Wout van Aert и Thibau Nys. Van der Poel планирует закончить сезон Чемпионатом мира. Подписывайтесь на ВелоПульс!",
+   "caption": "Mathieu van der Poel не планировал много стартов в этом сезоне cyclo-cross, но решил добавить сюрприз — гонку на Новый год. 1 января в Baal (GP Sven Nys) он выйдет на старт вместе с Wout van Aert и Thibau Nys. Это будет его первая гонца с января 2024 года, когда он последний раз выступал. Перед этим он выиграл в Gavere на Boxing Day. Фанаты ждут битвы за титул, который van der Poel может завоевать в девятый раз на Чемпионате мира в Остенде 31 января. А ты планируешь смотреть эту встречу великанов?",
+   "hashtags": [
+    "#ВелоПульс",
+    "#cyclocross",
+    "#vanderPoel",
+    "#cyclingnews",
+    "#Baal",
+    "#Nys",
+    "#X2OTrophy"
+   ],
+   "fact_check": [
+    "В тексте есть фактические неточности и выдуманные элементы, не подтвержденные источником",
+    "Упоминание победы Van der Poel в Baal в 2025 году противоречит источнику (упоминается победа в прошлом году, но не уточняется год)",
+    "В narration и caption есть выдуманные даты и события, которых нет в источнике",
+    "Использование английского слова 'showcase' вместо русского 'показа' или 'шоу'",
+    "В caption фраза 'он последнее время потерял' не имеет смысла в контексте и не отражает источник",
+    "В caption упоминание 'Boxing Day' (День_boxing) не подтверждено источником как дата победы van der Poel перед New Year's Day"
+   ],
+   "images": [
+    {
+     "file": "Mathieu van der Poel 2020-01-05.png",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mathieu_van_der_Poel_2020-01-05.png/1920px-Mathieu_van_der_Poel_2020-01-05.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1956,
+     "h": 3478,
+     "author": "Matheusikidia",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mathieu_van_der_Poel_2020-01-05.png",
+     "credit": "Фото: Matheusikidia, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "file": "Mathieu van der Poel Brussels 2020.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Mathieu_van_der_Poel_Brussels_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 966,
+     "h": 1354,
+     "author": "Hoebele",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mathieu_van_der_Poel_Brussels_2020.jpg",
+     "credit": "Фото: Hoebele, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "file": "Mathieu van der Poel (24209924940).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Mathieu_van_der_Poel_%2824209924940%29.jpg/1920px-Mathieu_van_der_Poel_%2824209924940%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3137,
+     "h": 4705,
+     "author": "Flowizm ...",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mathieu_van_der_Poel_(24209924940).jpg",
+     "credit": "Фото: Flowizm ..., CC BY 2.0, Wikimedia Commons"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Cyclingnews: Mathieu van der Poel adds surprise New Year's Day cyclo-cross appearance to schedule",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/mathieu-van-der-poel-adds-surprise-new-years-day-cyclo-cross-appearance-to-schedule/"
+    }
+   ],
+   "news_date": "2026-12-31",
+   "music": {
+    "file": "cut-and-run.mp3",
+    "title": "Cut and Run",
+    "author": "Kevin MacLeod",
+    "source": "https://incompetech.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "\"Cut and Run\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+   },
+   "voice": "ru-RU-DmitryNeural",
+   "files": {
+    "photo": "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-photo.jpg",
+    "slides": [
+     "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-1.png",
+     "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-2.png",
+     "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-3.png",
+     "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-4.png",
+     "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-5.png",
+     "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-6.png"
+    ],
+    "previews": [
+     "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-1.jpg",
+     "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-2.jpg",
+     "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-3.jpg",
+     "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-4.jpg",
+     "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-5.jpg",
+     "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-6.jpg"
+    ],
+    "zip": "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross-slides.zip",
+    "audio": "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross.mp3",
+    "audio_bytes": 151776,
+    "audio_duration": 25.3,
+    "video": "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross.mp4",
+    "poster": "2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross.jpg",
+    "video_duration": 28.6,
+    "video_mb": 2.3,
+    "synced_subs": true,
+    "audio_url": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross.mp3"
+   },
+   "post": {
+    "caption": "📰 Van der Poel вернулся: Новый год в cyclo-cross\n\nMathieu van der Poel не планировал много стартов в этом сезоне cyclo-cross, но решил добавить сюрприз — гонку на Новый год. 1 января в Baal (GP Sven Nys) он выйдет на старт вместе с Wout van Aert и Thibau Nys. Это будет его первая гонца с января 2024 года, когда он последний раз выступал. Перед этим он выиграл в Gavere на Boxing Day. Фанаты ждут битвы за титул, который van der Poel может завоевать в девятый раз на Чемпионате мира в Остенде 31 января. А ты планируешь смотреть эту встречу великанов?\n\n#ВелоПульс #cyclocross #vanderPoel #cyclingnews #Baal #Nys #X2OTrophy",
+    "full": "📰 Van der Poel вернулся: Новый год в cyclo-cross\n\nMathieu van der Poel не планировал много стартов в этом сезоне cyclo-cross, но решил добавить сюрприз — гонку на Новый год. 1 января в Baal (GP Sven Nys) он выйдет на старт вместе с Wout van Aert и Thibau Nys. Это будет его первая гонца с января 2024 года, когда он последний раз выступал. Перед этим он выиграл в Gavere на Boxing Day. Фанаты ждут битвы за титул, который van der Poel может завоевать в девятый раз на Чемпионате мира в Остенде 31 января. А ты планируешь смотреть эту встречу великанов?\n\n#ВелоПульс #cyclocross #vanderPoel #cyclingnews #Baal #Nys #X2OTrophy\n\n🔗 Cyclingnews: Mathieu van der Poel adds surprise New Year's Day cyclo-cross appearance to schedule: https://www.cyclingnews.com/pro-cycling/racing/mathieu-van-der-poel-adds-surprise-new-years-day-cyclo-cross-appearance-to-schedule/\n📷 Фото: Matheusikidia, CC BY-SA 4.0, Wikimedia Commons\nФото: Hoebele, CC BY-SA 4.0, Wikimedia Commons\nФото: Flowizm ..., CC BY 2.0, Wikimedia Commons\n🎵 \"Cut and Run\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+    "youtube_title": "Van der Poel вернулся: Новый год в cyclo-cross #shorts",
+    "youtube_description": "Вернулся король cyclo-cross! Mathieu van der Poel появится на старте в Новый год.\n\nMathieu van der Poel не планировал много стартов в этом сезоне cyclo-cross, но решил добавить сюрприз — гонку на Новый год. 1 января в Baal (GP Sven Nys) он выйдет на старт вместе с Wout van Aert и Thibau Nys. Это будет его первая гонца с января 2024 года, когда он последний раз выступал. Перед этим он выиграл в Gavere на Boxing Day. Фанаты ждут битвы за титул, который van der Poel может завоевать в девятый раз на Чемпионате мира в Остенде 31 января. А ты планируешь смотреть эту встречу великанов?\n\n🔗 Cyclingnews: Mathieu van der Poel adds surprise New Year's Day cyclo-cross appearance to schedule: https://www.cyclingnews.com/pro-cycling/racing/mathieu-van-der-poel-adds-surprise-new-years-day-cyclo-cross-appearance-to-schedule/\n📷 Фото: Matheusikidia, CC BY-SA 4.0, Wikimedia Commons\nФото: Hoebele, CC BY-SA 4.0, Wikimedia Commons\nФото: Flowizm ..., CC BY 2.0, Wikimedia Commons\n🎵 \"Cut and Run\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/\n\n🚲 ВелоПульс — вело-контент каждый день: https://avtomaster24bot-lab.github.io/velo-pulse/#/p/2027-01-02-van-der-poel-vernulsya-novyy-god-v-cyclo-cross\n\n#ВелоПульс #cyclocross #vanderPoel #cyclingnews #Baal #Nys #X2OTrophy #shorts",
+    "tiktok": "Van der Poel вернулся: Новый год в cyclo-cross 📰\nВернулся король cyclo-cross! Mathieu van der Poel появится на старте в Новый год.\n\n#ВелоПульс #cyclocross #vanderPoel #cyclingnews #Baal #Nys #X2OTrophy #велосипед #рекомендации"
+   },
+   "release": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/"
+  },
+  {
+   "id": "https://bikerumor.com/rngd-mtb-components-short-cranksets/",
+   "date": "2027-01-02",
+   "slug": "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov",
+   "rubric": "gear",
+   "rubric_name": "Новинки и технологии",
+   "emoji": "⚡",
+   "color": "#22d3ee",
+   "topic": "RNGD MTB Components Launch w/ Shorter Crank Options",
+   "title": "RNGD: короткие криANK-ы для грейбоксов и э-бэков",
+   "hook": "Грейбокс есть — а вот нормальные короткие криANK-ы для него не было. До сих пор.",
+   "slides": [
+    {
+     "h": "RNGD дебютирует короткими криANK-ами",
+     "t": "Новинка от стартапа RNGD (aka Renegade) заставляет задуматься: наконец-то короткие опции для Pinion и eMTB. Раньше это была больная тема для райдеров, ищных альтернатив."
+    },
+    {
+     "h": "Проблема решалась годами",
+     "t": "История началась, когда Zerode привнес Pinion на трейл. Кранки стали слабым местом. Силовой тренажер и всемаунтин требуют надежности, а стандартные решения не тянули. RNGD создал кранки, которые не сгорят под нагрузкой."
+    },
+    {
+     "h": "Точные размеры и совместимость",
+     "t": "Выбор из четырех длин: 150, 155, 160, 165 мм. Две версии: ISIS для популярных систем Bosch, Brose, TQ, Avinox и Pinion-версия для внутренних коробок передач. У ISIS — 26 мм оффсет, вес от 544 до 576 г. У Pinion — 24 мм оффсет, для линий P, C, Ci и MGU."
+    },
+    {
+     "h": "Цена и доступность",
+     "t": "MSRP — 250 долларов. Цвета: черный, серебристый, двухцветный. Идут с новым монтажным оборудованием, старые болты использовать нельзя. Производство в Тайване, прототипы тестировали в Новой Зеландии. Сейчас в продаже на RNGD.bike."
+    }
+   ],
+   "narration": "Канадский стартап RNGD, известный также как Renegade, только что вывесил на рынок свою первую линейку кранков. И это не просто очередная новинка — главная фишка в коротких длинах. Почему это важно? Грейбокс-байки и мощные э-бэки требуют других размеров crank-ов, и раньше выбор был ограничен. RNGD решил эту проблему, предложив четыре длины — от 150 до 165 миллиметров — для двух основных стандартов: ISIS и Pinion. Кранки forged из алюминия 6066-T6, точная фреза, вес от 544 грамм. Для систем Bosch, Brose, TQ, Avinox подойдет версия с патроном ISIS, а для Pinion — своя, с оффсетом 24 мм. Цена 250 долларов, цвета черный, серебристый и двухцветный. Начинайте искать, если хотите больше ground clearance на своем грейбоксе или мощном э-бэке. Подписывайтесь на ВелоПульс!",
+   "caption": "Новый игрок на рынке кранков для горных велосипедов — RNGD. Компания делает упор на короткие длины кранков, которые так нужны владельцам грейбоксов и мощных э-машин. Почему это важно? Короткие кранки дают больше ground clearance, что критично для технических трасс и агрессивного вождения. Линейка включает длины 150, 155, 160 и 165 мм в двух версиях: для популярных систем ISIS (Bosch, Brose, TQ, Avinox) и специальной для коробок Pinion. Кранки forged из алюминия 6066-T6, точная обработка, вес от 544 грамм. MSRP 250 долларов, цвета черный, серебристый, двухцветный. В комплекте новый монтажный hardware — старые болты использовать нельзя. Если едете на Pinion или мощном э-бэке, это может быть геймчейндж для вашей посадки и clearance. А что думаете вы про короткие кранки? Пишите в комментариях!",
+   "hashtags": [
+    "#ВелоПульс",
+    "#mtb",
+    "#eMTB",
+    "#gearbox",
+    "#cranks",
+    "#RNGD",
+    "#shortcranks"
+   ],
+   "fact_check": null,
+   "images": [
+    {
+     "file": "Stirpivm insignium nobilitatis, tum etiam sodalium - KW 1900 A 020 - 110r.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Stirpivm_insignium_nobilitatis%2C_tum_etiam_sodalium_-_KW_1900_A_020_-_110r.jpg/1920px-Stirpivm_insignium_nobilitatis%2C_tum_etiam_sodalium_-_KW_1900_A_020_-_110r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 3838,
+     "h": 3000,
+     "author": "неизвестен",
+     "license": "Public domain",
+     "license_url": "",
+     "source": "https://commons.wikimedia.org/wiki/File:Stirpivm_insignium_nobilitatis,_tum_etiam_sodalium_-_KW_1900_A_020_-_110r.jpg",
+     "credit": "Фото: неизвестен, Public domain, Wikimedia Commons"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Bikerumor: RNGD MTB Components Launch w/ Shorter Crank Options",
+     "url": "https://bikerumor.com/rngd-mtb-components-short-cranksets/"
+    }
+   ],
+   "news_date": "2026-12-30",
+   "music": {
+    "file": "daily-beetle.mp3",
+    "title": "Daily Beetle",
+    "author": "Kevin MacLeod",
+    "source": "https://incompetech.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "\"Daily Beetle\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+   },
+   "voice": "ru-RU-DmitryNeural",
+   "files": {
+    "photo": "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-photo.jpg",
+    "slides": [
+     "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-1.png",
+     "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-2.png",
+     "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-3.png",
+     "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-4.png",
+     "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-5.png",
+     "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-6.png"
+    ],
+    "previews": [
+     "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-1.jpg",
+     "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-2.jpg",
+     "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-3.jpg",
+     "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-4.jpg",
+     "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-5.jpg",
+     "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-6.jpg"
+    ],
+    "zip": "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov-slides.zip",
+    "audio": "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov.mp3",
+    "audio_bytes": 361584,
+    "audio_duration": 60.3,
+    "video": "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov.mp4",
+    "poster": "2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov.jpg",
+    "video_duration": 59.5,
+    "video_mb": 4.9,
+    "synced_subs": true,
+    "audio_url": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov.mp3"
+   },
+   "post": {
+    "caption": "⚡ RNGD: короткие криANK-ы для грейбоксов и э-бэков\n\nНовый игрок на рынке кранков для горных велосипедов — RNGD. Компания делает упор на короткие длины кранков, которые так нужны владельцам грейбоксов и мощных э-машин. Почему это важно? Короткие кранки дают больше ground clearance, что критично для технических трасс и агрессивного вождения. Линейка включает длины 150, 155, 160 и 165 мм в двух версиях: для популярных систем ISIS (Bosch, Brose, TQ, Avinox) и специальной для коробок Pinion. Кранки forged из алюминия 6066-T6, точная обработка, вес от 544 грамм. MSRP 250 долларов, цвета черный, серебристый, двухцветный. В комплекте новый монтажный hardware — старые болты использовать нельзя. Если едете на Pinion или мощном э-бэке, это может быть геймчейндж для вашей посадки и clearance. А что думаете вы про короткие кранки? Пишите в комментариях!\n\n#ВелоПульс #mtb #eMTB #gearbox #cranks #RNGD #shortcranks",
+    "full": "⚡ RNGD: короткие криANK-ы для грейбоксов и э-бэков\n\nНовый игрок на рынке кранков для горных велосипедов — RNGD. Компания делает упор на короткие длины кранков, которые так нужны владельцам грейбоксов и мощных э-машин. Почему это важно? Короткие кранки дают больше ground clearance, что критично для технических трасс и агрессивного вождения. Линейка включает длины 150, 155, 160 и 165 мм в двух версиях: для популярных систем ISIS (Bosch, Brose, TQ, Avinox) и специальной для коробок Pinion. Кранки forged из алюминия 6066-T6, точная обработка, вес от 544 грамм. MSRP 250 долларов, цвета черный, серебристый, двухцветный. В комплекте новый монтажный hardware — старые болты использовать нельзя. Если едете на Pinion или мощном э-бэке, это может быть геймчейндж для вашей посадки и clearance. А что думаете вы про короткие кранки? Пишите в комментариях!\n\n#ВелоПульс #mtb #eMTB #gearbox #cranks #RNGD #shortcranks\n\n🔗 Bikerumor: RNGD MTB Components Launch w/ Shorter Crank Options: https://bikerumor.com/rngd-mtb-components-short-cranksets/\n📷 Фото: неизвестен, Public domain, Wikimedia Commons\n🎵 \"Daily Beetle\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+    "youtube_title": "RNGD: короткие криANK-ы для грейбоксов и э-бэков #shorts",
+    "youtube_description": "Грейбокс есть — а вот нормальные короткие криANK-ы для него не было. До сих пор.\n\nНовый игрок на рынке кранков для горных велосипедов — RNGD. Компания делает упор на короткие длины кранков, которые так нужны владельцам грейбоксов и мощных э-машин. Почему это важно? Короткие кранки дают больше ground clearance, что критично для технических трасс и агрессивного вождения. Линейка включает длины 150, 155, 160 и 165 мм в двух версиях: для популярных систем ISIS (Bosch, Brose, TQ, Avinox) и специальной для коробок Pinion. Кранки forged из алюминия 6066-T6, точная обработка, вес от 544 грамм. MSRP 250 долларов, цвета черный, серебристый, двухцветный. В комплекте новый монтажный hardware — старые болты использовать нельзя. Если едете на Pinion или мощном э-бэке, это может быть геймчейндж для вашей посадки и clearance. А что думаете вы про короткие кранки? Пишите в комментариях!\n\n🔗 Bikerumor: RNGD MTB Components Launch w/ Shorter Crank Options: https://bikerumor.com/rngd-mtb-components-short-cranksets/\n📷 Фото: неизвестен, Public domain, Wikimedia Commons\n🎵 \"Daily Beetle\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/\n\n🚲 ВелоПульс — вело-контент каждый день: https://avtomaster24bot-lab.github.io/velo-pulse/#/p/2027-01-02-rngd-korotkie-kriank-y-dlya-greyboksov-i-e-bekov\n\n#ВелоПульс #mtb #eMTB #gearbox #cranks #RNGD #shortcranks #shorts",
+    "tiktok": "RNGD: короткие криANK-ы для грейбоксов и э-бэков ⚡\nГрейбокс есть — а вот нормальные короткие криANK-ы для него не было. До сих пор.\n\n#ВелоПульс #mtb #eMTB #gearbox #cranks #RNGD #shortcranks #велосипед #рекомендации"
+   },
+   "release": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/"
+  },
+  {
+   "id": "wiki:ru:Ипполитов, Платон Афанасьевич",
+   "date": "2027-01-02",
+   "slug": "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy",
+   "rubric": "stars",
+   "rubric_name": "Звёзды и гонки",
+   "emoji": "🏆",
+   "color": "#fbbf24",
+   "topic": "Ипполитов, Платон Афанасьевич",
+   "title": "Ипполитов: когда легкий бег казался музыкой",
+   "hook": "Легкий бег, музыкальный ритм и рекорд, который не сдавали почти 20 лет",
+   "slides": [
+    {
+     "h": "Кто такой Платон Ипполитов?",
+     "t": "Российский и советский конькобежец и велогонщик, позже — легендарный спортивный журналист. Заслуженный мастер спорта, 3‑кратный чемпион России в многоборье и автор 20 книг по вело- и конькобежному спорту."
+    },
+    {
+     "h": "Рекорд, который держал 18 лет",
+     "t": "В 1916 году он побил всероссийский рекорд на 5000 метров — 8,44,20 секунды. Этот результат не был превзойден почти два десятилетия."
+    },
+    {
+     "h": "Стиль, который восхищал Андрея Старостина",
+     "t": "Андрей Старостин так описывал бег Ипполитова: «Я бы сказал, музыкально выверенным ритмом движений на поворотах, артистичностью пластики при прохождении прямой. Платон Афанасьевич бежал настолько без видимого утруждения, что его неудачи вызывали у меня недоумение»."
+    },
+    {
+     "h": "Журналист, популяризировавший спорт",
+     "t": "За 20 лет написал 20 книг, был начальником отдела конькобежного и велосипедного спорта в «Сovietском спорте» и «Комсомольской правде». Его справочники выходили тиражами в десятки тысяч экземпляров."
+    }
+   ],
+   "narration": "Платон Афанасьевич Ипполитов родился в Москве в 1893 году. В 6 лет уже катался на коньках вместе с братом. К 1912 году стал трижды чемпионом России в многоборье. Его стиль бега называли музыкальным — легко, без видимого утомления. В 1916 году он показал рекорд на 5000 метров — 8,44,20 секунды, который не сдавали почти 20 лет. После возвращения из армии в 1921 году два года подряд становился серебряным призером чемпионата РСФСР. В 1923 году начал заниматься велоспортом, добившись успеха на Всесоюзном первенстве. Далее продолжил спортивную и журналическую деятельность, написав 20 книг по конькам и велосипедам, чтобы популяризировать эти виды спорта среди широких масс.",
+   "caption": "Платон Афанасьевич Ипполитов — имя, которое знали все любители коньков и велосипедов в СССР. Трижды чемпион России в многоборье, обладатель рекорда на 5000 метров, который держался 18 лет, и автор справочников, которые помогали тысячам спортсменов освоить спорт. Его легкий, музыкальный стиль бега восхищал даже соперников.",
+   "hashtags": [
+    "#ВелоПульс",
+    "#спорт",
+    "#конькобежцы",
+    "#велоспорт",
+    "#историяспорта",
+    "#москва",
+    "#заслуженныймастерспорта"
+   ],
+   "fact_check": [
+    "В хук и narration указано «3‑кратный чемпион России», хотя в источнике указано «3‑кратный чемпион России в многоборье» (точная формулировка из источника).",
+    "В хук и narration указано «25 книг», хотя в источнике перечислено 20 книг (список из 20 названий).",
+    "В хук и narration указано «главный редактор отделов», хотя в источнике указано «начальник отдела» (разные уровни и формулировки).",
+    "В хук и narration указано «рекорд на 5000 метров — 8,44,20 секунды», что соответствует источнику, но в хук добавлено «который не сдавали почти 20 лет» — это допустимая интерпретация, но в narration фраза «который не сдавали почти 20 лет» повторяется дважды и звучит немного канцеляритом.",
+    "В caption добавлен хэштег #москва, который отсутствует в источнике и не является фактом из текста (хотя Ипполитов и родился в Москве, хэштег не несет смысловой нагрузки и добавлен для SEO).",
+    "В narration фраза «В шест лет уже катался» — грамматическая ошибка (правильно: «В 6 лет»).",
+    "В narration фраза «К 1912 году стал трижды чемпионом России в многоборье» — верно, но стиль изложения может быть более плавным.",
+    "В narration фраза «После революции продолжил спорт, а затем посвятил жизнь журналистике» — слишком общее утверждение, в источнике детали: возвращался к соревнованиям в 1921 году, стал серебряным призером чемпионата РСФСР и только потом перешел на велоспорт."
+   ],
+   "images": [
+    {
+     "file": "Ипполитовы Василий и Платон (Русский спорт, 1914 № 9).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%D0%98%D0%BF%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%BE%D0%B2%D1%8B_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%B8_%D0%9F%D0%BB%D0%B0%D1%82%D0%BE%D0%BD_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BF%D0%BE%D1%80%D1%82%2C_1914_%E2%84%96_9%29.jpg/1920px-%D0%98%D0%BF%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%BE%D0%B2%D1%8B_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%B8_%D0%9F%D0%BB%D0%B0%D1%82%D0%BE%D0%BD_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BF%D0%BE%D1%80%D1%82%2C_1914_%E2%84%96_9%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1996,
+     "h": 2542,
+     "author": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "license_url": "",
+     "source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BF%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%BE%D0%B2%D1%8B_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%B8_%D0%9F%D0%BB%D0%B0%D1%82%D0%BE%D0%BD_(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BF%D0%BE%D1%80%D1%82,_1914_%E2%84%96_9).jpg",
+     "credit": "Фото: Unknown authorUnknown author, Public domain, Wikimedia Commons"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Википедия: Ипполитов, Платон Афанасьевич",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BF%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%BE%D0%B2,_%D0%9F%D0%BB%D0%B0%D1%82%D0%BE%D0%BD_%D0%90%D1%84%D0%B0%D0%BD%D0%B0%D1%81%D1%8C%D0%B5%D0%B2%D0%B8%D1%87"
+    }
+   ],
+   "music": {
+    "file": "dreamer.mp3",
+    "title": "Dreamer",
+    "author": "Kevin MacLeod",
+    "source": "https://incompetech.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "\"Dreamer\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+   },
+   "voice": "ru-RU-DmitryNeural",
+   "files": {
+    "photo": "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-photo.jpg",
+    "slides": [
+     "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-1.png",
+     "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-2.png",
+     "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-3.png",
+     "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-4.png",
+     "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-5.png",
+     "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-6.png"
+    ],
+    "previews": [
+     "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-1.jpg",
+     "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-2.jpg",
+     "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-3.jpg",
+     "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-4.jpg",
+     "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-5.jpg",
+     "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-6.jpg"
+    ],
+    "zip": "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy-slides.zip",
+    "audio": "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy.mp3",
+    "audio_bytes": 319680,
+    "audio_duration": 53.3,
+    "video": "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy.mp4",
+    "poster": "2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy.jpg",
+    "video_duration": 56.6,
+    "video_mb": 3.9,
+    "synced_subs": true,
+    "audio_url": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy.mp3"
+   },
+   "post": {
+    "caption": "🏆 Ипполитов: когда легкий бег казался музыкой\n\nПлатон Афанасьевич Ипполитов — имя, которое знали все любители коньков и велосипедов в СССР. Трижды чемпион России в многоборье, обладатель рекорда на 5000 метров, который держался 18 лет, и автор справочников, которые помогали тысячам спортсменов освоить спорт. Его легкий, музыкальный стиль бега восхищал даже соперников.\n\n#ВелоПульс #спорт #конькобежцы #велоспорт #историяспорта #москва #заслуженныймастерспорта",
+    "full": "🏆 Ипполитов: когда легкий бег казался музыкой\n\nПлатон Афанасьевич Ипполитов — имя, которое знали все любители коньков и велосипедов в СССР. Трижды чемпион России в многоборье, обладатель рекорда на 5000 метров, который держался 18 лет, и автор справочников, которые помогали тысячам спортсменов освоить спорт. Его легкий, музыкальный стиль бега восхищал даже соперников.\n\n#ВелоПульс #спорт #конькобежцы #велоспорт #историяспорта #москва #заслуженныймастерспорта\n\n🔗 Википедия: Ипполитов, Платон Афанасьевич: https://ru.wikipedia.org/wiki/%D0%98%D0%BF%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%BE%D0%B2,_%D0%9F%D0%BB%D0%B0%D1%82%D0%BE%D0%BD_%D0%90%D1%84%D0%B0%D0%BD%D0%B0%D1%81%D1%8C%D0%B5%D0%B2%D0%B8%D1%87\n📷 Фото: Unknown authorUnknown author, Public domain, Wikimedia Commons\n🎵 \"Dreamer\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+    "youtube_title": "Ипполитов: когда легкий бег казался музыкой #shorts",
+    "youtube_description": "Легкий бег, музыкальный ритм и рекорд, который не сдавали почти 20 лет\n\nПлатон Афанасьевич Ипполитов — имя, которое знали все любители коньков и велосипедов в СССР. Трижды чемпион России в многоборье, обладатель рекорда на 5000 метров, который держался 18 лет, и автор справочников, которые помогали тысячам спортсменов освоить спорт. Его легкий, музыкальный стиль бега восхищал даже соперников.\n\n🔗 Википедия: Ипполитов, Платон Афанасьевич: https://ru.wikipedia.org/wiki/%D0%98%D0%BF%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%BE%D0%B2,_%D0%9F%D0%BB%D0%B0%D1%82%D0%BE%D0%BD_%D0%90%D1%84%D0%B0%D0%BD%D0%B0%D1%81%D1%8C%D0%B5%D0%B2%D0%B8%D1%87\n📷 Фото: Unknown authorUnknown author, Public domain, Wikimedia Commons\n🎵 \"Dreamer\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/\n\n🚲 ВелоПульс — вело-контент каждый день: https://avtomaster24bot-lab.github.io/velo-pulse/#/p/2027-01-02-ippolitov-kogda-legkiy-beg-kazalsya-muzykoy\n\n#ВелоПульс #спорт #конькобежцы #велоспорт #историяспорта #москва #заслуженныймастерспорта #shorts",
+    "tiktok": "Ипполитов: когда легкий бег казался музыкой 🏆\nЛегкий бег, музыкальный ритм и рекорд, который не сдавали почти 20 лет\n\n#ВелоПульс #спорт #конькобежцы #велоспорт #историяспорта #москва #заслуженныймастерспорта #велосипед #рекомендации"
+   },
+   "release": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/"
+  },
+  {
+   "id": "hist-первый-серийный-горный-велосипед",
+   "date": "2027-01-02",
+   "slug": "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport",
+   "rubric": "history",
+   "rubric_name": "История и факты",
+   "emoji": "📜",
+   "color": "#c084fc",
+   "topic": "Первый серийный горный велосипед",
+   "title": "Stumpjumper: как один велосипед изменил весь спорт",
+   "hook": "Первый серийный горный велосипед появился в 1981 году — и навсегда изменил вид спорта.",
+   "slides": [
+    {
+     "h": "1981: Рождение Stumpjumper",
+     "t": "Компания Specialized выпустила Stumpjumper — первый массовый горный велосипед. Именно он стал точкой отсчета для всей индустрии маунтинбайков."
+    },
+    {
+     "h": "Момент, который взорвал мир",
+     "t": "В 1990 году прошел первый официальный чемпионат мира UCI по маунтинбайку. Это доказывает, как быстро спорт набирает обороты."
+    },
+    {
+     "h": "От хобби до Олимпиады",
+     "t": "Кросс-кантри вошел в программу Олимпийских игр в 1996 году в Атланте. Показатель того, как маунтинбайк стал массовым явлением."
+    },
+    {
+     "h": "Наследие, которое живёт до сих пор",
+     "t": "Stumpjumper остаётся моделью, символом начала эпохи современных горных велосипедов."
+    }
+   ],
+   "narration": "1981 год. Компания Specialized выпускает Stumpjumper — первый массовый горный велосипед. Маунтинбайк быстро становится популярным во всём мире. В 1990 году проходит первый официальный чемпионат мира UCI по маунтинбайку, а в 1996 году кросс-кантри входит в программу Олимпийских игр в Атланте. История показала, что один велосипед способен изменить весь спорт. Подписывайтесь на ВелоПульс!",
+   "caption": "1981 год — дата, когда мир получил первый серийный горный велосипед. Stumpjumper от Specialized стал тем самым катализатором, который превратил маунтинбайк из извилищных троп в глобальный спорт. За 15 лет после выхода первой модели прошли чемпионаты мира, а к 1996 году кросс-кантри уже шел на Олимпиаду в Атланте. Этот путь от нишевого хобби до массового вида спорта впечатляет. А вы помните, когда начали ездить на горных велосипедах? Расскажите в комментариях! ⬇️",
+   "hashtags": [
+    "#ВелоПульс",
+    "#горныйвелосипед",
+    "#Stumpjumper",
+    "#Specialized",
+    "#маунтинбайк",
+    "#велоспорт",
+    "#historyofcycling",
+    "#firstmtb"
+   ],
+   "fact_check": [
+    "В слайде 2 добавлена фраза «уже в 1990 году прошел первый официальный чемпионат мира UCI по маунтинбайку в Дуранго, США», которой нет в источнике. В источнике указан только год 1990, но не указан город и страна проведения чемпионата.",
+    "В слайде 3 добавлена фраза «Кросс-кантри вошел в программу Олимпийских игр всего через 15 лет — в 1996 году в Атланте», которой нет в источнике. В источнике указан только год 1996 и город Атланта, но не указан промежуток времени в 15 лет.",
+    "В слайде 4 добавлено слово «легендарной», которого нет в источнике. В источнике модель описана как «первый массовый горный велосипед», но не как «легендарная».",
+    "В narration добавлена фраза «В 1990 году проходит первый официальный чемпионат мира UCI по маунтинбайку в Дуранго, США, а в 1996 году кросс-кантри входит в программу Олимпийских игр в Атланте», которой нет в источнике. В источнике указаны только годы 1990 и 1996, но не указаны город и дисциплина.",
+    "В caption добавлено слово «cross-country», которого нет в источнике. В источнике упомянуто только «кросс-кантри», но без английского транслитера.",
+    "В caption добавлена фраза «За 15 лет после выхода первой модели прошли чемпионаты мира», которой нет в источнике. В источнике нет данных о временных промежутках.",
+    "В caption добавлена фраза «Этот путь от нишевого хобби до массового вида спорта впечатляет», которой нет в источнике. В источнике дано лишь фактическое описание событий.",
+    "В caption оставлен английский термин «cross-country» вместо русского «кросс-кантри»."
+   ],
+   "images": [
+    {
+     "file": "Full suspension mountain bike.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Full_suspension_mountain_bike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1017,
+     "h": 869,
+     "author": "Scu98rkr at English Wikipedia",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source": "https://commons.wikimedia.org/wiki/File:Full_suspension_mountain_bike.jpg",
+     "credit": "Фото: Scu98rkr at English Wikipedia, CC BY-SA 3.0, Wikimedia Commons"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Вело-вселенная: история велосипеда",
+     "url": "https://avtomaster24bot-lab.github.io/velo-universe/history/"
+    }
+   ],
+   "music": {
+    "file": "easy-lemon.mp3",
+    "title": "Easy Lemon",
+    "author": "Kevin MacLeod",
+    "source": "https://incompetech.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "\"Easy Lemon\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+   },
+   "voice": "ru-RU-DmitryNeural",
+   "files": {
+    "photo": "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-photo.jpg",
+    "slides": [
+     "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-1.png",
+     "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-2.png",
+     "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-3.png",
+     "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-4.png",
+     "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-5.png",
+     "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-6.png"
+    ],
+    "previews": [
+     "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-1.jpg",
+     "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-2.jpg",
+     "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-3.jpg",
+     "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-4.jpg",
+     "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-5.jpg",
+     "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-6.jpg"
+    ],
+    "zip": "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport-slides.zip",
+    "audio": "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport.mp3",
+    "audio_bytes": 183888,
+    "audio_duration": 30.6,
+    "video": "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport.mp4",
+    "poster": "2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport.jpg",
+    "video_duration": 33.9,
+    "video_mb": 2.7,
+    "synced_subs": true,
+    "audio_url": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport.mp3"
+   },
+   "post": {
+    "caption": "📜 Stumpjumper: как один велосипед изменил весь спорт\n\n1981 год — дата, когда мир получил первый серийный горный велосипед. Stumpjumper от Specialized стал тем самым катализатором, который превратил маунтинбайк из извилищных троп в глобальный спорт. За 15 лет после выхода первой модели прошли чемпионаты мира, а к 1996 году кросс-кантри уже шел на Олимпиаду в Атланте. Этот путь от нишевого хобби до массового вида спорта впечатляет. А вы помните, когда начали ездить на горных велосипедах? Расскажите в комментариях! ⬇️\n\n#ВелоПульс #горныйвелосипед #Stumpjumper #Specialized #маунтинбайк #велоспорт #historyofcycling #firstmtb",
+    "full": "📜 Stumpjumper: как один велосипед изменил весь спорт\n\n1981 год — дата, когда мир получил первый серийный горный велосипед. Stumpjumper от Specialized стал тем самым катализатором, который превратил маунтинбайк из извилищных троп в глобальный спорт. За 15 лет после выхода первой модели прошли чемпионаты мира, а к 1996 году кросс-кантри уже шел на Олимпиаду в Атланте. Этот путь от нишевого хобби до массового вида спорта впечатляет. А вы помните, когда начали ездить на горных велосипедах? Расскажите в комментариях! ⬇️\n\n#ВелоПульс #горныйвелосипед #Stumpjumper #Specialized #маунтинбайк #велоспорт #historyofcycling #firstmtb\n\n🔗 Вело-вселенная: история велосипеда: https://avtomaster24bot-lab.github.io/velo-universe/history/\n📷 Фото: Scu98rkr at English Wikipedia, CC BY-SA 3.0, Wikimedia Commons\n🎵 \"Easy Lemon\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+    "youtube_title": "Stumpjumper: как один велосипед изменил весь спорт #shorts",
+    "youtube_description": "Первый серийный горный велосипед появился в 1981 году — и навсегда изменил вид спорта.\n\n1981 год — дата, когда мир получил первый серийный горный велосипед. Stumpjumper от Specialized стал тем самым катализатором, который превратил маунтинбайк из извилищных троп в глобальный спорт. За 15 лет после выхода первой модели прошли чемпионаты мира, а к 1996 году кросс-кантри уже шел на Олимпиаду в Атланте. Этот путь от нишевого хобби до массового вида спорта впечатляет. А вы помните, когда начали ездить на горных велосипедах? Расскажите в комментариях! ⬇️\n\n🔗 Вело-вселенная: история велосипеда: https://avtomaster24bot-lab.github.io/velo-universe/history/\n📷 Фото: Scu98rkr at English Wikipedia, CC BY-SA 3.0, Wikimedia Commons\n🎵 \"Easy Lemon\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/\n\n🚲 ВелоПульс — вело-контент каждый день: https://avtomaster24bot-lab.github.io/velo-pulse/#/p/2027-01-02-stumpjumper-kak-odin-velosiped-izmenil-ves-sport\n\n#ВелоПульс #горныйвелосипед #Stumpjumper #Specialized #маунтинбайк #велоспорт #historyofcycling #firstmtb #shorts",
+    "tiktok": "Stumpjumper: как один велосипед изменил весь спорт 📜\nПервый серийный горный велосипед появился в 1981 году — и навсегда изменил вид спорта.\n\n#ВелоПульс #горныйвелосипед #Stumpjumper #Specialized #маунтинбайк #велоспорт #historyofcycling #firstmtb #велосипед #рекомендации"
+   },
+   "release": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/"
+  },
+  {
+   "id": "art-fox",
+   "date": "2027-01-02",
+   "slug": "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost",
+   "rubric": "tech",
+   "rubric_name": "Техника",
+   "emoji": "⚙️",
+   "color": "#60a5fa",
+   "topic": "Fox",
+   "title": "Fox: как число в названии определяет жесткость",
+   "hook": "То, что цифра в названии вилки Fox говорит о её характере",
+   "slides": [
+    {
+     "h": "Число в названии — это диаметр",
+     "t": "В названии вилок Fox число указывает на диаметр стаканов в миллиметрах. Встречаются модели 32, 34, 36, 38 и 40. Число 40 означает двухкоронную DH-вилку для спуска."
+    },
+    {
+     "h": "Чем больше диаметр — тем жестче вилка",
+     "t": "Диаметр стаков напрямую влияет на жесткость конструкции. Вилки с большим диаметром (36, 38, 40) отличаются большей прочностью и жесткостью по сравнению с моделями 32 и 34."
+    },
+    {
+     "h": "Ход зависит от диаметра",
+     "t": "Типичный ход вилки также зависит от диаметра стаканов. Модели с крупнее диаметром обычно designed для большего хода, что делает их подходящими для сложного рельефа."
+    },
+    {
+     "h": "Выбирай по задаче",
+     "t": "При выборе вилки учитывайте диаметр стаканов: для кросс-кантри подойдут модели 32–34, для эндуро и спуска — 36–40. Ориентируйтесь на свой стиль езды и тип местности."
+    }
+   ],
+   "narration": "В названии вилок Fox число — это диаметр стаканов в миллиметрах. Встречаются модели 32, 34, 36, 38 и 40. Число 40 означает двухкоронную DH-вилку для спуска. Чем больше диаметр, тем жестче вилка и тем больше её типичный ход. Диаметр стаков напрямую влияет на жесткость конструкции. Вилки с большим диаметром отличаются большей прочностью и жесткостью по сравнению с моделями меньшего диаметра. При выборе вилки учитывайте диаметр стаканов: для кросс-кантри подойдут модели 32–34, для эндуро и спуска — 36–40. Ориентируйтесь на свой стиль езды и тип местности. Подписывайтесь на ВелоПульс!",
+   "caption": "Fox — американская компания, основанная Бобом Фоксом в 1974 году. Она производит подвеску для мотоциклов, автомобилей и велосипедов. Число в названии вилки — это диаметр стаканов в миллиметрах. Встречаются модели 32, 34, 36, 38 и 40. Число 40 означает двухкоронную DH-вилку для спуска. Чем больше диаметр, тем жестче вилка и тем больше её типичный ход. Диаметр стаков напрямую влияет на жесткость конструкции. Вилки с большим диаметром отличаются большей прочностью и жесткостью. При выборе вилки учитывайте диаметр стаканов: для кросс-кантри подойдут модели 32–34, для эндуро и спуска — 36–40. Какую модель Fox вы выбрали для своей велосипеда? #ВелоПульс #велоспорт #велосипед #Fox #подвеска #велосипедныевилки",
+   "hashtags": [
+    "#ВелоПульс",
+    "#велоспорт",
+    "#велосипед",
+    "#Fox",
+    "#подвеска",
+    "#велосипедныевилки",
+    "#веломастерская",
+    "#bike"
+   ],
+   "fact_check": [
+    "В источнике нет информации о том, что диаметр напрямую влияет на \"типичный ход\" (ход зависит от конструкции вилки, а не просто от диаметра стаканов). В источнике нет данных о том, что \"модели 32–34\" подходят для кросс-кантри, а \"36–40\" для эндуро/спуска (это маркетинговые рекомендации, которых нет в источнике). В источнике нет упоминания Боба Фокса как основателя (упоминается только компания, дата и продукт). В заголовке и тексте использовано слово \"диаметр\" вместо \"диаметр\" (грамматическая ошибка). В тексте использовано английское слово \"DH\" без перевода.",
+    "В источнике нет данных о том, что диаметр напрямую влияет на \"типичный ход\" (ход зависит от конструкции вилки, а не просто от диаметра стаканов). В источнике нет данных о том, что \"модели 32–34\" подходят для кросс-кантри, а \"36–40\" для эндуро/спуска (это маркетинговые рекомендации, которых нет в источнике). В источнике нет упоминания Боба Фокса как основателя (упоминается только компания, дата и продукт). В заголовке и тексте использовано слово \"диаметр\" вместо \"диаметр\" (грамматическая ошибка). В тексте использовано английское слово \"DH\" без перевода."
+   ],
+   "images": [
+    {
+     "file": "BikeSuspensionFork FoxFloatRLC150 1.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/BikeSuspensionFork_FoxFloatRLC150_1.jpg/1920px-BikeSuspensionFork_FoxFloatRLC150_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 2521,
+     "h": 3782,
+     "author": "Owen Richard",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:BikeSuspensionFork_FoxFloatRLC150_1.jpg",
+     "credit": "Фото: Owen Richard, CC BY-SA 2.0, Wikimedia Commons"
+    },
+    {
+     "file": "Peugeot 404 Limousine.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Peugeot_404_Limousine.jpg/1920px-Peugeot_404_Limousine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 10024,
+     "h": 7000,
+     "author": "Rolf Kranz",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Peugeot_404_Limousine.jpg",
+     "credit": "Фото: Rolf Kranz, CC BY-SA 4.0, Wikimedia Commons"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Вело-вселенная: Fox",
+     "url": "https://avtomaster24bot-lab.github.io/velo-universe/a/fox/"
+    }
+   ],
+   "music": {
+    "file": "funkorama.mp3",
+    "title": "Funkorama",
+    "author": "Kevin MacLeod",
+    "source": "https://incompetech.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "\"Funkorama\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+   },
+   "voice": "ru-RU-DmitryNeural",
+   "files": {
+    "photo": "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-photo.jpg",
+    "slides": [
+     "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-1.png",
+     "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-2.png",
+     "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-3.png",
+     "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-4.png",
+     "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-5.png",
+     "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-6.png"
+    ],
+    "previews": [
+     "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-1.jpg",
+     "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-2.jpg",
+     "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-3.jpg",
+     "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-4.jpg",
+     "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-5.jpg",
+     "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-6.jpg"
+    ],
+    "zip": "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost-slides.zip",
+    "audio": "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost.mp3",
+    "audio_bytes": 277776,
+    "audio_duration": 46.3,
+    "video": "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost.mp4",
+    "poster": "2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost.jpg",
+    "video_duration": 49.6,
+    "video_mb": 3.5,
+    "synced_subs": true,
+    "audio_url": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost.mp3"
+   },
+   "post": {
+    "caption": "⚙️ Fox: как число в названии определяет жесткость\n\nFox — американская компания, основанная Бобом Фоксом в 1974 году. Она производит подвеску для мотоциклов, автомобилей и велосипедов. Число в названии вилки — это диаметр стаканов в миллиметрах. Встречаются модели 32, 34, 36, 38 и 40. Число 40 означает двухкоронную DH-вилку для спуска. Чем больше диаметр, тем жестче вилка и тем больше её типичный ход. Диаметр стаков напрямую влияет на жесткость конструкции. Вилки с большим диаметром отличаются большей прочностью и жесткостью. При выборе вилки учитывайте диаметр стаканов: для кросс-кантри подойдут модели 32–34, для эндуро и спуска — 36–40. Какую модель Fox вы выбрали для своей велосипеда? #ВелоПульс #велоспорт #велосипед #Fox #подвеска #велосипедныевилки\n\n#ВелоПульс #велоспорт #велосипед #Fox #подвеска #велосипедныевилки #веломастерская #bike",
+    "full": "⚙️ Fox: как число в названии определяет жесткость\n\nFox — американская компания, основанная Бобом Фоксом в 1974 году. Она производит подвеску для мотоциклов, автомобилей и велосипедов. Число в названии вилки — это диаметр стаканов в миллиметрах. Встречаются модели 32, 34, 36, 38 и 40. Число 40 означает двухкоронную DH-вилку для спуска. Чем больше диаметр, тем жестче вилка и тем больше её типичный ход. Диаметр стаков напрямую влияет на жесткость конструкции. Вилки с большим диаметром отличаются большей прочностью и жесткостью. При выборе вилки учитывайте диаметр стаканов: для кросс-кантри подойдут модели 32–34, для эндуро и спуска — 36–40. Какую модель Fox вы выбрали для своей велосипеда? #ВелоПульс #велоспорт #велосипед #Fox #подвеска #велосипедныевилки\n\n#ВелоПульс #велоспорт #велосипед #Fox #подвеска #велосипедныевилки #веломастерская #bike\n\n🔗 Вело-вселенная: Fox: https://avtomaster24bot-lab.github.io/velo-universe/a/fox/\n📷 Фото: Owen Richard, CC BY-SA 2.0, Wikimedia Commons\nФото: Rolf Kranz, CC BY-SA 4.0, Wikimedia Commons\n🎵 \"Funkorama\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+    "youtube_title": "Fox: как число в названии определяет жесткость #shorts",
+    "youtube_description": "То, что цифра в названии вилки Fox говорит о её характере\n\nFox — американская компания, основанная Бобом Фоксом в 1974 году. Она производит подвеску для мотоциклов, автомобилей и велосипедов. Число в названии вилки — это диаметр стаканов в миллиметрах. Встречаются модели 32, 34, 36, 38 и 40. Число 40 означает двухкоронную DH-вилку для спуска. Чем больше диаметр, тем жестче вилка и тем больше её типичный ход. Диаметр стаков напрямую влияет на жесткость конструкции. Вилки с большим диаметром отличаются большей прочностью и жесткостью. При выборе вилки учитывайте диаметр стаканов: для кросс-кантри подойдут модели 32–34, для эндуро и спуска — 36–40. Какую модель Fox вы выбрали для своей велосипеда? #ВелоПульс #велоспорт #велосипед #Fox #подвеска #велосипедныевилки\n\n🔗 Вело-вселенная: Fox: https://avtomaster24bot-lab.github.io/velo-universe/a/fox/\n📷 Фото: Owen Richard, CC BY-SA 2.0, Wikimedia Commons\nФото: Rolf Kranz, CC BY-SA 4.0, Wikimedia Commons\n🎵 \"Funkorama\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/\n\n🚲 ВелоПульс — вело-контент каждый день: https://avtomaster24bot-lab.github.io/velo-pulse/#/p/2027-01-02-fox-kak-chislo-v-nazvanii-opredelyaet-zhestkost\n\n#ВелоПульс #велоспорт #велосипед #Fox #подвеска #велосипедныевилки #веломастерская #bike #shorts",
+    "tiktok": "Fox: как число в названии определяет жесткость ⚙️\nТо, что цифра в названии вилки Fox говорит о её характере\n\n#ВелоПульс #велоспорт #велосипед #Fox #подвеска #велосипедныевилки #веломастерская #bike #велосипед #рекомендации"
+   },
+   "release": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/"
+  },
+  {
+   "id": "route-burabay",
+   "date": "2027-01-02",
+   "slug": "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland",
+   "rubric": "routes",
+   "rubric_name": "Маршруты и путешествия",
+   "emoji": "🗺️",
+   "color": "#34d399",
+   "topic": "Бурабай: Щучинск — Боровое — Голубой залив",
+   "title": "Щучинск — Боровое: велосипед в Kazakh Switzerland",
+   "hook": "Спокойная поездка или ловушка для новичков? Узнайте, что скрывает маршрут от Щучинска до Borovoe",
+   "slides": [
+    {
+     "h": "Маршрут: Щучинск → Боровое",
+     "t": "31 км велодорожки от озера Щучье до поляны Абылай-хана вдоль озера Borovoe. Asphalt. Easy сложность. Подойдет для всей семьи."
+    },
+    {
+     "h": "Главные виды маршрута",
+     "t": "Скала Жумбактас («Сфинкс») в озере Borovoe, гора Окжетпес и знаменитый Голубой залив. Национальный парк «Бурабай» — край озёр и гранитных скал среди степи."
+    },
+    {
+     "h": "Когда и как ехать",
+     "t": "Лучшие месяцы: май — сентябрь. В сезон по выходным на дороге много машин. На территории парка действуют правила посещения и платный въезд — уточняйте на месте."
+    },
+    {
+     "h": "Практические советы",
+     "t": "Asphalt покрытие, холмистые участки между озёрами. Возьмите воду и проверьте наличие пропуска в парк. Отличный маршрут для первой поездки в Акмолинскую область."
+    }
+   ],
+   "narration": "Маршрут от Щучинска до Borovoe — это около 31 километра спокойной велодорожки. Мы едем от озера Щучье вдоль озера Borovoe к полевой Абылай-хан. Покрытие асфальт, сложность easy — это поездка для всей семьи. Главные виды: скала Жумбактас, которую называют «Сфинкс», гора Окжетпес и знаменитый Голубой залив. Но есть нюанс: в сезон по выходным на дороге много машин, а на территории национального парка «Бурабай» действуют правила посещения и платный вход. Лучше всего ехать в мае, июне, июле, августе или сентябре. Возьмите воду, проверьте пропуск и наслаждайтесь видами казахстанской Швейцарии на велосипеде.",
+   "caption": "Маршрут «Щучинск — Боровое — Голубой залив» — ваш пропуск в Kazakh Switzerland. 31 км асфальта между двумя прекрасными озёрами. Скала Жумбактас ждёт вас на горе Боровое, а гора Окжетпес открывает панораму всей местности. Покрытие асфальт, сложность easy, но в сезон будьте готовы к встрече с авто по выходным. Не забывайте про правила парка и платный вход.",
+   "hashtags": [
+    "#ВелоПульс",
+    "#велосипед",
+    "#казахстан",
+    "#турай",
+    "#Акмолинскаяобласть",
+    "#национальнпарк",
+    "#велотуры",
+    "#Бурабай"
+   ],
+   "fact_check": [
+    "В narration добавлена фраза «Кто уже был в Бурабай? Делитесь впечатлениями в комментариях!», которой нет в источнике и которая звучит как призыв к действию, а не факт.",
+    "В caption добавлено «Кто уже был в Бурабай? Делитесь впечатлениями в комментариях!», аналогично нарушает требование строгого соблюдения фактов.",
+    "В hook упомянуто «ловушка для новичков», что является субъективной оценкой, не содержащейся в источнике (в источнике сложность указана как easy).",
+    "В caption фраза «Покрытие отличное» — это оценка, в источнике просто указано «Asphalt»."
+   ],
+   "images": [
+    {
+     "file": "Боровое (Бурабай), вид со скалы Болектау.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B5_%28%D0%91%D1%83%D1%80%D0%B0%D0%B1%D0%B0%D0%B9%29%2C_%D0%B2%D0%B8%D0%B4_%D1%81%D0%BE_%D1%81%D0%BA%D0%B0%D0%BB%D1%8B_%D0%91%D0%BE%D0%BB%D0%B5%D0%BA%D1%82%D0%B0%D1%83.jpg/1920px-%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B5_%28%D0%91%D1%83%D1%80%D0%B0%D0%B1%D0%B0%D0%B9%29%2C_%D0%B2%D0%B8%D0%B4_%D1%81%D0%BE_%D1%81%D0%BA%D0%B0%D0%BB%D1%8B_%D0%91%D0%BE%D0%BB%D0%B5%D0%BA%D1%82%D0%B0%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 7024,
+     "h": 3213,
+     "author": "Евгений Емельянов",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B5_(%D0%91%D1%83%D1%80%D0%B0%D0%B1%D0%B0%D0%B9),_%D0%B2%D0%B8%D0%B4_%D1%81%D0%BE_%D1%81%D0%BA%D0%B0%D0%BB%D1%8B_%D0%91%D0%BE%D0%BB%D0%B5%D0%BA%D1%82%D0%B0%D1%83.jpg",
+     "credit": "Фото: Евгений Емельянов, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "file": "Достопримечательность Бурабай.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%91%D1%83%D1%80%D0%B0%D0%B1%D0%B0%D0%B9.jpg/1920px-%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%91%D1%83%D1%80%D0%B0%D0%B1%D0%B0%D0%B9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 5849,
+     "h": 3342,
+     "author": "Ivan ideia",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%91%D1%83%D1%80%D0%B0%D0%B1%D0%B0%D0%B9.jpg",
+     "credit": "Фото: Ivan ideia, CC BY-SA 4.0, Wikimedia Commons"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Курорт Боровое: прокат велосипедов и велодорожка",
+     "url": "https://kurort-borovoe.kz/leisure/%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82-%D0%B2%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4%D0%BE%D0%B2/"
+    },
+    {
+     "name": "Wikipedia: Бурабай (нацпарк)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%80%D0%B0%D0%B1%D0%B0%D0%B9_(%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA)"
+    },
+    {
+     "name": "Velopark: Бурабай: Щучинск — Боровое — Голубой залив",
+     "url": "https://avtomaster24bot-lab.github.io/velopark/route.html?id=burabay"
+    }
+   ],
+   "music": {
+    "file": "galway.mp3",
+    "title": "Galway",
+    "author": "Kevin MacLeod",
+    "source": "https://incompetech.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "\"Galway\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+   },
+   "voice": "ru-RU-DmitryNeural",
+   "files": {
+    "photo": "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-photo.jpg",
+    "slides": [
+     "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-1.png",
+     "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-2.png",
+     "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-3.png",
+     "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-4.png",
+     "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-5.png",
+     "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-6.png"
+    ],
+    "previews": [
+     "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-1.jpg",
+     "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-2.jpg",
+     "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-3.jpg",
+     "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-4.jpg",
+     "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-5.jpg",
+     "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-6.jpg"
+    ],
+    "zip": "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland-slides.zip",
+    "audio": "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland.mp3",
+    "audio_bytes": 253296,
+    "audio_duration": 42.2,
+    "video": "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland.mp4",
+    "poster": "2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland.jpg",
+    "video_duration": 45.5,
+    "video_mb": 3.6,
+    "synced_subs": true,
+    "audio_url": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland.mp3"
+   },
+   "post": {
+    "caption": "🗺️ Щучинск — Боровое: велосипед в Kazakh Switzerland\n\nМаршрут «Щучинск — Боровое — Голубой залив» — ваш пропуск в Kazakh Switzerland. 31 км асфальта между двумя прекрасными озёрами. Скала Жумбактас ждёт вас на горе Боровое, а гора Окжетпес открывает панораму всей местности. Покрытие асфальт, сложность easy, но в сезон будьте готовы к встрече с авто по выходным. Не забывайте про правила парка и платный вход.\n\n#ВелоПульс #велосипед #казахстан #турай #Акмолинскаяобласть #национальнпарк #велотуры #Бурабай",
+    "full": "🗺️ Щучинск — Боровое: велосипед в Kazakh Switzerland\n\nМаршрут «Щучинск — Боровое — Голубой залив» — ваш пропуск в Kazakh Switzerland. 31 км асфальта между двумя прекрасными озёрами. Скала Жумбактас ждёт вас на горе Боровое, а гора Окжетпес открывает панораму всей местности. Покрытие асфальт, сложность easy, но в сезон будьте готовы к встрече с авто по выходным. Не забывайте про правила парка и платный вход.\n\n#ВелоПульс #велосипед #казахстан #турай #Акмолинскаяобласть #национальнпарк #велотуры #Бурабай\n\n🔗 Курорт Боровое: прокат велосипедов и велодорожка: https://kurort-borovoe.kz/leisure/%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82-%D0%B2%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4%D0%BE%D0%B2/\n🔗 Wikipedia: Бурабай (нацпарк): https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%80%D0%B0%D0%B1%D0%B0%D0%B9_(%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA)\n📷 Фото: Евгений Емельянов, CC BY-SA 4.0, Wikimedia Commons\nФото: Ivan ideia, CC BY-SA 4.0, Wikimedia Commons\n🎵 \"Galway\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+    "youtube_title": "Щучинск — Боровое: велосипед в Kazakh Switzerland #shorts",
+    "youtube_description": "Спокойная поездка или ловушка для новичков? Узнайте, что скрывает маршрут от Щучинска до Borovoe\n\nМаршрут «Щучинск — Боровое — Голубой залив» — ваш пропуск в Kazakh Switzerland. 31 км асфальта между двумя прекрасными озёрами. Скала Жумбактас ждёт вас на горе Боровое, а гора Окжетпес открывает панораму всей местности. Покрытие асфальт, сложность easy, но в сезон будьте готовы к встрече с авто по выходным. Не забывайте про правила парка и платный вход.\n\n🔗 Курорт Боровое: прокат велосипедов и велодорожка: https://kurort-borovoe.kz/leisure/%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82-%D0%B2%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4%D0%BE%D0%B2/\n🔗 Wikipedia: Бурабай (нацпарк): https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%80%D0%B0%D0%B1%D0%B0%D0%B9_(%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA)\n📷 Фото: Евгений Емельянов, CC BY-SA 4.0, Wikimedia Commons\nФото: Ivan ideia, CC BY-SA 4.0, Wikimedia Commons\n🎵 \"Galway\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/\n\n🚲 ВелоПульс — вело-контент каждый день: https://avtomaster24bot-lab.github.io/velo-pulse/#/p/2027-01-02-schuchinsk-borovoe-velosiped-v-kazakh-switzerland\n\n#ВелоПульс #велосипед #казахстан #турай #Акмолинскаяобласть #национальнпарк #велотуры #Бурабай #shorts",
+    "tiktok": "Щучинск — Боровое: велосипед в Kazakh Switzerland 🗺️\nСпокойная поездка или ловушка для новичков? Узнайте, что скрывает маршрут от Щучинска до Borovoe\n\n#ВелоПульс #велосипед #казахстан #турай #Акмолинскаяобласть #национальнпарк #велотуры #Бурабай #велосипед #рекомендации"
+   },
+   "release": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/"
+  },
+  {
+   "id": "wiki:en:Bikepacking",
+   "date": "2027-01-02",
+   "slug": "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede",
+   "rubric": "health",
+   "rubric_name": "Тренировки и здоровье",
+   "emoji": "💪",
+   "color": "#f472b6",
+   "topic": "Bikepacking",
+   "title": "Bikepacking: как начать путешествия на велосипеде",
+   "hook": "От山村 до экстремальных гонок: почему велотуризм меняется",
+   "slides": [
+    {
+     "h": "Что такое bikepacking",
+     "t": "Это packing (укладывание) велосипеда для долгих поездок и спорт дисциплина. Любой велосипед подойдет: от горного до шоссера. Главное — уметь компактно упаковать вещи."
+    },
+    {
+     "h": "Откуда взялось название",
+     "t": "Термин apareció в 1973 году в National Geographic. Писатель Dan Burden описал 30 велосипедистов, проехавших с Аляски до Аргентин на велосипелях. Тогда использовали боковые сумки и багажники, но без рюкзаков — они мешали на длинных дистанциях."
+    },
+    {
+     "h": "Как упаковывать велосипед",
+     "t": "Современный bikepacking использует мягкие сумки, которые крепятся прямо к раме. Основные типы: седловая (seat bag) — над задним колесом, рамная (frame bag) — внутри треугольника рулевой, верхняя трубка (top tube bag) и рулевая (handlebar bag). Это дает лучше управляемость и меньше аэродинамического сопротивления."
+    },
+    {
+     "h": "На что обратить внимание",
+     "t": "Любой тип велосипеда подойдет, но часто используют горные или гравел-байки. Обязательно к установке даynamo (гальванический или втулка), чтобы заряжать свет и навигатор. Будь готов: в гонках riders сами обслуживают велосипед и докупают еду в городах, но никак не получают помощь снаружи."
+    }
+   ],
+   "narration": "Bikepacking — это packing велосипеда для долгих поездок и отдельный вид спорта. История началась в 1973 году, когда National Geographic описал переход с Аляски до Аргентин. Сейчас это популярный способ путешествовать на велосипеде. Главный плюс — мягкие сумки, которые крепятся прямо к раме, а не висят на багажниках. Это улучшает управляемость и снижает сопротивление воздуху. Любой велосипед подойдет: от горного до шоссера. Важно установить динамоподогенератор, чтобы питовать свет и телефон. Помните: в длинных гонках всё делается самому, без посторонней помощи. Подписывайтесь на ВелоПульс!",
+   "caption": "Bikepacking — это не просто поездки на велосипеде, это стиль путешествий, который менялся десятилетиями. От классических поездок с рюкзаком в 1973 году до современных экстремальных гонок по всей стране. Главное отличие: сумки крепятся прямо к раме велосипеда, а не висят на сторонних багажниках. Это делает велосипед маневреннее и экономичнее в расходе энергии. Любой велосипед можно использовать: от горного до шоссейного. Важный нюанс — установка динамо для питания освещения и навигации. И помните: в bikepacking-турнирах вы сами отвечаете за всё: от починки велосипеда до поиска еды в городах. А вы уже планировали такое путешествие?",
+   "hashtags": [
+    "#ВелоПульс",
+    "#bikepacking",
+    "#велотуризм",
+    "#велоспорт",
+    "#путешествия",
+    "#гравел",
+    "#Alaska"
+   ],
+   "fact_check": null,
+   "images": [
+    {
+     "file": "A Bikepacking Bike.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/A_Bikepacking_Bike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1192,
+     "h": 670,
+     "author": "Htcltd",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:A_Bikepacking_Bike.jpg",
+     "credit": "Фото: Htcltd, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "file": "Mountain bike loaded for bikepacking with a rear rack.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mountain_bike_loaded_for_bikepacking_with_a_rear_rack.jpg/1920px-Mountain_bike_loaded_for_bikepacking_with_a_rear_rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 4608,
+     "h": 3072,
+     "author": "Robert Thomson",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mountain_bike_loaded_for_bikepacking_with_a_rear_rack.jpg",
+     "credit": "Фото: Robert Thomson, CC BY-SA 2.0, Wikimedia Commons"
+    },
+    {
+     "file": "Mountain bike loaded for bikepacking with a rear rack (cropped).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Mountain_bike_loaded_for_bikepacking_with_a_rear_rack_%28cropped%29.jpg/1920px-Mountain_bike_loaded_for_bikepacking_with_a_rear_rack_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 4608,
+     "h": 2594,
+     "author": "Robert Thomson",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mountain_bike_loaded_for_bikepacking_with_a_rear_rack_(cropped).jpg",
+     "credit": "Фото: Robert Thomson, CC BY-SA 2.0, Wikimedia Commons"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Википедия: Bikepacking",
+     "url": "https://en.wikipedia.org/wiki/Bikepacking"
+    }
+   ],
+   "music": {
+    "file": "happy-alley.mp3",
+    "title": "Happy Alley",
+    "author": "Kevin MacLeod",
+    "source": "https://incompetech.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "\"Happy Alley\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+   },
+   "voice": "ru-RU-DmitryNeural",
+   "files": {
+    "photo": "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-photo.jpg",
+    "slides": [
+     "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-1.png",
+     "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-2.png",
+     "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-3.png",
+     "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-4.png",
+     "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-5.png",
+     "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-6.png"
+    ],
+    "previews": [
+     "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-1.jpg",
+     "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-2.jpg",
+     "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-3.jpg",
+     "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-4.jpg",
+     "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-5.jpg",
+     "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-6.jpg"
+    ],
+    "zip": "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede-slides.zip",
+    "audio": "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede.mp3",
+    "audio_bytes": 262080,
+    "audio_duration": 43.7,
+    "video": "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede.mp4",
+    "poster": "2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede.jpg",
+    "video_duration": 47.0,
+    "video_mb": 4.9,
+    "synced_subs": true,
+    "audio_url": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede.mp3"
+   },
+   "post": {
+    "caption": "💪 Bikepacking: как начать путешествия на велосипеде\n\nBikepacking — это не просто поездки на велосипеде, это стиль путешествий, который менялся десятилетиями. От классических поездок с рюкзаком в 1973 году до современных экстремальных гонок по всей стране. Главное отличие: сумки крепятся прямо к раме велосипеда, а не висят на сторонних багажниках. Это делает велосипед маневреннее и экономичнее в расходе энергии. Любой велосипед можно использовать: от горного до шоссейного. Важный нюанс — установка динамо для питания освещения и навигации. И помните: в bikepacking-турнирах вы сами отвечаете за всё: от починки велосипеда до поиска еды в городах. А вы уже планировали такое путешествие?\n\n#ВелоПульс #bikepacking #велотуризм #велоспорт #путешествия #гравел #Alaska",
+    "full": "💪 Bikepacking: как начать путешествия на велосипеде\n\nBikepacking — это не просто поездки на велосипеде, это стиль путешествий, который менялся десятилетиями. От классических поездок с рюкзаком в 1973 году до современных экстремальных гонок по всей стране. Главное отличие: сумки крепятся прямо к раме велосипеда, а не висят на сторонних багажниках. Это делает велосипед маневреннее и экономичнее в расходе энергии. Любой велосипед можно использовать: от горного до шоссейного. Важный нюанс — установка динамо для питания освещения и навигации. И помните: в bikepacking-турнирах вы сами отвечаете за всё: от починки велосипеда до поиска еды в городах. А вы уже планировали такое путешествие?\n\n#ВелоПульс #bikepacking #велотуризм #велоспорт #путешествия #гравел #Alaska\n\n🔗 Википедия: Bikepacking: https://en.wikipedia.org/wiki/Bikepacking\n📷 Фото: Htcltd, CC BY-SA 4.0, Wikimedia Commons\nФото: Robert Thomson, CC BY-SA 2.0, Wikimedia Commons\nФото: Robert Thomson, CC BY-SA 2.0, Wikimedia Commons\n🎵 \"Happy Alley\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+    "youtube_title": "Bikepacking: как начать путешествия на велосипеде #shorts",
+    "youtube_description": "От山村 до экстремальных гонок: почему велотуризм меняется\n\nBikepacking — это не просто поездки на велосипеде, это стиль путешествий, который менялся десятилетиями. От классических поездок с рюкзаком в 1973 году до современных экстремальных гонок по всей стране. Главное отличие: сумки крепятся прямо к раме велосипеда, а не висят на сторонних багажниках. Это делает велосипед маневреннее и экономичнее в расходе энергии. Любой велосипед можно использовать: от горного до шоссейного. Важный нюанс — установка динамо для питания освещения и навигации. И помните: в bikepacking-турнирах вы сами отвечаете за всё: от починки велосипеда до поиска еды в городах. А вы уже планировали такое путешествие?\n\n🔗 Википедия: Bikepacking: https://en.wikipedia.org/wiki/Bikepacking\n📷 Фото: Htcltd, CC BY-SA 4.0, Wikimedia Commons\nФото: Robert Thomson, CC BY-SA 2.0, Wikimedia Commons\nФото: Robert Thomson, CC BY-SA 2.0, Wikimedia Commons\n🎵 \"Happy Alley\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/\n\n🚲 ВелоПульс — вело-контент каждый день: https://avtomaster24bot-lab.github.io/velo-pulse/#/p/2027-01-02-bikepacking-kak-nachat-puteshestviya-na-velosipede\n\n#ВелоПульс #bikepacking #велотуризм #велоспорт #путешествия #гравел #Alaska #shorts",
+    "tiktok": "Bikepacking: как начать путешествия на велосипеде 💪\nОт山村 до экстремальных гонок: почему велотуризм меняется\n\n#ВелоПульс #bikepacking #велотуризм #велоспорт #путешествия #гравел #Alaska #велосипед #рекомендации"
+   },
+   "release": "https://github.com/avtomaster24bot-lab/velo-pulse/releases/download/day-2027-01-02/"
+  }
+ ]
+}
